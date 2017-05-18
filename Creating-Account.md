@@ -66,7 +66,7 @@ This output indicates that there is one transaction pending.
 If your transaction is pending forever, why ?
 
 If you running your nodes on testnet check your transaction, balances, block,
-and etc.  http://testnet.etherscan.io
+and etc.  https://ropsten.etherscan.io
 
 Getting account balances. Try this one line at at time.
 ```javascript
