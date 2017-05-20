@@ -10,4 +10,4 @@ For non-Ubuntu specific, this works on Mac OS X as well.
 
 * [[Installing Ethereum|Installing-Ethereum]]
 * [[Starting Ethereum|Starting-Ethereum]]
-* [[Creating accounts and first contract.|Creating-Account]]
+* [[Creating accounts|Creating-Account]]
