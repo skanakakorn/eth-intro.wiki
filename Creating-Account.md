@@ -86,3 +86,5 @@ Geth can execute java script directly.
 ```
 $ geth --exec 'loadScript("checkbalances.js")' attach http://localhost:8545
 ```
+
+Exercise: Use --preload option to make checkAllBalances available in your console.
