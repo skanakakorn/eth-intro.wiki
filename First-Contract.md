@@ -25,8 +25,12 @@ This is stored in a file called contract_1st.sol.
 
 Compiling your first contract.
 
-Open up a browser tab for online compiler here
-https://ethereum.github.io/browser-solidity/#version=0.3.6
+You can compile contract via various means. The two simplest one are using Remix IDE from Mist and online compiler.
+
+For Mist, select Develop, Open Remix IDE.
+For online compiler, open up a browser tab.
+
+https://ethereum.github.io/browser-solidity/#version=0.4.10
 Copy the contract code to the window of compiler.
 
 Bring up a file create_contract1.js, replace some code with code from “Web3
