@@ -3,7 +3,7 @@ Copyright by Suttipong Kanakakorn 2017.
 Please ask permission to distribute this document by sending email to this
 address bbdada@gmail.com.
 
-### Starting Ethereum
+### Starting Ethereum Using Public Test Network
 Starting Ethereum node and connect to public test network
 ```
 cd eth-intro
@@ -29,6 +29,23 @@ Or
 geth --verbosity 0 console
 ```
 
+### Starting ethereum node in development mode
+```
+/usr/bin/geth --dev \
+--rpc --rpcaddr "0.0.0.0" \
+--rpcport 8545 --rpcapi "admin,db,eth,debug,miner,net,shh,txpool,personal,web3" console
+```
+Warning: your data will go away after rebooting.
+
+### Using Mist with existing node
+Choose one of this command depends on your platform.
+```
+mist.exe --rpc http://192.168.56.102:8545
+/Applications/Mist.app/Contents/MacOS/Mist --rpc http://192.168.56.102:8545
+mist --rpc http://192.168.56.102:8545
+```
+
+### Connect geth as client to a node.
 Connect to the local node. Do this on a separate ssh prompt.
 ```
 geth attach http://localhost:8545
