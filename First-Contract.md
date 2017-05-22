@@ -2,6 +2,7 @@
 
 ### Writing your first contract
 ```
+pragma solidity ^0.4.10;
 contract MessageStorage {
     string storedData;
 
