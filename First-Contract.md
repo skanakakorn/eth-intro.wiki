@@ -79,10 +79,5 @@ tx_data = web3.eth.getTransaction(tx_hash)
 console.log(contract.get())
 ```
 
-```javascript
-tx_data = web3.eth.getTransaction(tx_hash)
-console.log(contract.get())
-```
-
 All of the codes for interacting with contract are in the file
 call_contract.js.
