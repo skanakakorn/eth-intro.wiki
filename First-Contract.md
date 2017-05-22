@@ -88,9 +88,9 @@ All of the codes for interacting with contract are in the file
 call_contract.js.
 
 ### Questions
-* 1. What is ABI ?
-* 2. Why does a contract have an address ?
-* 3. Using `eth.getTransactionCount` and `eth.getTransactionFromBlock` how
+* What is ABI ?
+* Why does a contract have an address ?
+* Using `eth.getTransactionCount` and `eth.getTransactionFromBlock` how
  do you figure out which block has a transaction ?
-* 4. Using `eth.getTransactionReceipt TRANSACTION_HASH` print a transaction receipt.
+* Using `eth.getTransactionReceipt TRANSACTION_HASH` print a transaction receipt.
 
