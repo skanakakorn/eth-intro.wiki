@@ -61,6 +61,7 @@ geth attach
 geth attach http://localhost:8500
 ```
 
-Why did they fail ?
-
-What should I do to connect via http to work if I want to use port 8500 ?
+* Why did they fail ?
+* What should I do to connect via http to work if I want to use port 8500 ?
+* What's the difference between "geth" and "get attach" ?
+* How do you prevent client using http to create an account ?
