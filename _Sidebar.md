@@ -3,4 +3,5 @@
 * [[Creating accounts|Creating-Account]]
 * [[First contracts|First-Contract]]
 * [[Tweeter contracts|Tweeter-Contract]]
+* [[Creating your own currencies|Creating-your-currencies]]
 
