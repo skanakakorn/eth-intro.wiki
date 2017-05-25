@@ -100,5 +100,5 @@ call_contract.js.
     }
 ```
 * From "Math" contract, add a method called `setBase(int baseVal)`. This would 
-set multiplication base. Add another method called melbas(int param). This would multiply 
+set multiplication base. Add another method called mulbase(int param). This would multiply 
 param with baseVal and return int.
