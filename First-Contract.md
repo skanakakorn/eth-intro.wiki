@@ -93,4 +93,12 @@ call_contract.js.
 * Using `eth.getTransactionCount` and `eth.getTransactionFromBlock` how
  do you figure out which block has a transaction ?
 * Using `eth.getTransactionReceipt TRANSACTION_HASH` print a transaction receipt.
-
+* Write a Contract called "Math" that has function multiply. The function would look like this
+```
+    function multiply(int a, int b) constant returns(int retVal) {
+        return a * b;
+    }
+```
+* From "Math" contract, add a method called `setBase(int baseVal)`. This would 
+set multiplication base. Add another method called melbas(int param). This would multiply 
+param with baseVal and return int.
