@@ -37,3 +37,8 @@ The solutions for both tweet.js and tweet_read.js are here: https://github.com/s
 
 Now we want to associate sender's address with some name. Therefor we need name registration system.
 Please take a look at [name registry contract name_registry.sol](https://github.com/skanakakorn/eth-intro/blob/master/name_registry.sol)
+
+With name registration we need new contract tweet_storage2.sol and nodejs dapp tweet2.js 
+and tweet_read2.js. These are all in the repositories.
+You need to modify only contract address in tweet2.js and tweet_read2.js for your application
+to work.
