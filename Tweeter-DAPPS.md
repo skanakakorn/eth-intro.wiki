@@ -33,5 +33,7 @@ nodejs tweet_read.js --id 0
 nodejs tweet_read.js --id 1
 ```
 
+The solutions for both tweet.js and tweet_read.js are here: https://github.com/skanakakorn/eth-intro/blob/master/ans
+
 Now we want to associate sender's address with some name. Therefor we need name registration system.
-Please take a look at [name registry contract name_registry.sol](https://github.com/skanakakorn/eth-intro/blob/master/tweet_storage.sol)
+Please take a look at [name registry contract name_registry.sol](https://github.com/skanakakorn/eth-intro/blob/master/name_registry.sol)
