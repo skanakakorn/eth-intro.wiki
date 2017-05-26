@@ -16,6 +16,8 @@ You can use option `--from_index` to send tweet from account 1 instead.
 nodejs tweet.js --from_index 1 "My tw2"
 ```
 
+
+
 Exercise: tweet.js does not work right away. There are minor things to change to make it work! 
 Please look at the source code and try to figure it out.
 
@@ -30,3 +32,6 @@ Exercise: Expand tweet_read.js to use --id option to print any tweet specified b
 nodejs tweet_read.js --id 0
 nodejs tweet_read.js --id 1
 ```
+
+Now we want to associate sender's address with some name. Therefor we need name registration system.
+Please take a look at [name registry contract name_registry.sol](https://github.com/skanakakorn/eth-intro/blob/master/tweet_storage.sol)
