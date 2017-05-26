@@ -44,3 +44,15 @@ With name registration we need new contract tweet_storage2.sol and nodejs dapp t
 and tweet_read2.js. These are all in the repositories. Please deploy tweet_storage2.sol.
 You need to modify only contract address in tweet2.js and tweet_read2.js for your application
 to work.
+
+Here is output from tweet_read2.js
+```
+Mac[738]:~/w/eth/eth-intro% node tweet_read2.js --latest
+{ _: [], latest: true }
+Using account: 0xff357062b1345367dc602a1877d9fad79ba6fbfb
+Number of tweets:4
+Latest tweet:wawa,4,0xff357062b1345367dc602a1877d9fad79ba6fbfb
+Name:Jack, address:0xff357062b1345367dc602a1877d9fad79ba6fbfb, msg:wawa
+```
+
+Optional work: Implement --id option for tweet_read2.js
