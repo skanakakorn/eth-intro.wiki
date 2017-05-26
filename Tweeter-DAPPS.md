@@ -1,8 +1,10 @@
 Here we are going to implement tweeter using Ethereum contract and nodejs.
 [Tweeter Contract](https://github.com/skanakakorn/eth-intro/blob/master/tweet_storage.sol)
+The file is named tweet_storage.sol.
 
 The nodejs command line app is here.
 [Tweet Node JS Simple App](https://github.com/skanakakorn/eth-intro/blob/master/tweet.js)
+The file is named tweet.js.
 
 By default tweet.js will send tweet from account 0.
 ```
