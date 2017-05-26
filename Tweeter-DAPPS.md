@@ -18,3 +18,15 @@ nodejs tweet.js --from_index 1 "My tw2"
 
 Exercise: tweet.js does not work right away. There are minor things to change to make it work! 
 Please look at the source code and try to figure it out.
+
+Use tweet_read.js to read from blockchain for your tweets.
+```
+nodejs tweet_read.js
+nodejs tweet_read.js --latest
+```
+
+Exercise: Expand tweet_read.js to use --id option to print any tweet specified by ID.
+```
+nodejs tweet_read.js --id 0
+nodejs tweet_read.js --id 1
+```
