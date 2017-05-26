@@ -36,9 +36,11 @@ nodejs tweet_read.js --id 1
 The solutions for both tweet.js and tweet_read.js are here: https://github.com/skanakakorn/eth-intro/blob/master/ans
 
 Now we want to associate sender's address with some name. Therefor we need name registration system.
-Please take a look at [name registry contract name_registry.sol](https://github.com/skanakakorn/eth-intro/blob/master/name_registry.sol)
+Please take a look at [name registry contract name_registry.sol](https://github.com/skanakakorn/eth-intro/blob/master/name_registry.sol).
+There is no name registration app. You can write one as an optional work or just use Mist
+to fill in the registration data.
 
 With name registration we need new contract tweet_storage2.sol and nodejs dapp tweet2.js 
-and tweet_read2.js. These are all in the repositories.
+and tweet_read2.js. These are all in the repositories. Please deploy tweet_storage2.sol.
 You need to modify only contract address in tweet2.js and tweet_read2.js for your application
 to work.
