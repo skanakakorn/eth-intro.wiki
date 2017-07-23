@@ -36,7 +36,11 @@ geth --verbosity 0 console
 --rpc --rpcaddr "0.0.0.0" \
 --rpcport 8545 --rpcapi "admin,db,eth,debug,miner,net,shh,txpool,personal,web3" console
 ```
-Warning: your data will go away after rebooting.
+You can use shell script.
+```
+./ge_linux_dev.sh
+./ge_linux_dev.sh console
+```
 
 ### Using Mist with existing node
 Choose one of this command depends on your platform.
