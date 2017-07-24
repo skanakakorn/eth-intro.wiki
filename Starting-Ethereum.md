@@ -71,3 +71,4 @@ geth attach http://localhost:8500
 * 3 What's the difference between "geth" and "geth attach" ?
 * 4 How do you prevent client using http to create an account ?
 * 5 How do you limit client to connect to a node only on local machine ?
+* 6 How do you use $geth attach ipc://<THE REST> to connect to server using IPC.
