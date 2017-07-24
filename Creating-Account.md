@@ -44,6 +44,8 @@ or
 > eth.getBlock("pending", true).transactions
 or
 > eth.pendingTransactions
+or
+> eth.getBlock(BLOCK_NUMBER)
 ```
 
 This output indicates that there is one transaction pending.
