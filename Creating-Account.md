@@ -93,3 +93,5 @@ Exercise:
 1. Use --preload option to make checkAllBalances available in your console.
 2. There is a script mine_background.js which does automatic mining. 
 Use --preload option to load this script when connecting as client.
+3. Edit send_ether.js to add option --amount so you can specify the amount of to 
+send to an address.
