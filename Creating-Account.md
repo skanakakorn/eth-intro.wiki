@@ -81,7 +81,7 @@ checkAllBalances()
 Sending ether via javascript. Make sure you modify your port in send_ether.js
 properly.
 ```
-nodejs send_ether.js --to ADDRESS
+$ nodejs send_ether.js --to ADDRESS
 ```
 
 Geth can execute java script directly.
@@ -89,9 +89,17 @@ Geth can execute java script directly.
 $ geth --exec 'loadScript("checkbalances.js")' attach http://localhost:8545
 ```
 
+There is a script mine_background.js which does automatic mining. 
+We can use --preload option to load this script when connecting as client.
+```
+$ geth --preload mine_background.js attach http://localhost:8545
+```
+
+Tips:
+Start 3 ssh windows (using putty for Windows), one would run server with console.
+One would start as client and preload mine_background.js. One would start as regular client.
+
 Exercise: 
 1. Use --preload option to make checkAllBalances available in your console.
-2. There is a script mine_background.js which does automatic mining. 
-Use --preload option to load this script when connecting as client.
-3. Edit send_ether.js to add option --amount so you can specify the amount of to 
-send to an address.
+2. Using pico to edit send_ether.js to add option --amount so you can specify the amount of to 
+send to an address. You can use ctrl-x y to save the file.
