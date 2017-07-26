@@ -16,14 +16,6 @@ You can use option `--from_index` to send tweet from account 1 instead.
 nodejs tweet.js --from_index 1 "My tw2"
 ```
 
-Questions and experiments
-1. Create contract name registry. Note the owner of the contract.
-2. Register names in the contract from at least 3 address.
-3. Execute contract as someone else to unregister a name.
-Do not select contract owner as the one who send the transaction.
-
-
-
 Exercise: tweet.js does not work right away. There are minor things to change to make it work! 
 Please look at the source code and try to figure it out.
 
