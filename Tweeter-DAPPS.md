@@ -40,7 +40,7 @@ Please take a look at [name registry contract name_registry.sol](https://github.
 There is no name registration app. You can write one as an optional work or just use Mist
 to fill in the registration data.
 
-With name registration we need new contract tweet_storage2.sol and nodejs dapp tweet2.js 
+With name registration we need new contract [tweet_storage2.sol](https://github.com/skanakakorn/eth-intro/blob/master/tweet_storage2.sol) and nodejs dapp tweet2.js 
 and tweet_read2.js. These are all in the repositories. Please deploy tweet_storage2.sol.
 You need to modify only contract address in tweet2.js and tweet_read2.js for your application
 to work.
