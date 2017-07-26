@@ -46,6 +46,13 @@ Please take a look at [name registry contract name_registry.sol](https://github.
 There is no name registration app. You can write one as an optional work or just use Mist
 to fill in the registration data.
 
+Experiment:
+1. Register at least 3 names.
+2. Try to unregister 2 names. How do you execute contract ?
+(Hint) Who is the sender of the transaction ?
+3. Use adminUnregister to unregister someone. Execute contract
+as admin and not admin.
+
 With name registration we need new contract [tweet_storage2.sol](https://github.com/skanakakorn/eth-intro/blob/master/tweet_storage2.sol) and nodejs dapp tweet2.js 
 and tweet_read2.js. These are all in the repositories. Please deploy tweet_storage2.sol.
 You need to modify only contract address in tweet2.js and tweet_read2.js for your application
