@@ -54,7 +54,7 @@ mist --rpc http://192.168.56.102:8545
 Connect to the local node. Do this on a separate ssh prompt.
 ```
 geth attach http://localhost:8545
-geth attach ipc://$HOME/.ethereum/testnet/geth.ipc
+geth attach ipc://$HOME/myetherdata/devdata/geth.ipc
 ```
 
 Link: https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console
