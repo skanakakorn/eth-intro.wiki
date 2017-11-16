@@ -63,9 +63,12 @@ Name:Jack, address:0xff357062b1345367dc602a1877d9fad79ba6fbfb, msg:wawa
 
 Optional work: Implement --id option for tweet_read2.js
 
-Optional work: Modify TweetStorage.sol to allow admin to ban certain address from using the contract.
-Hint: Use mapping(address => bool) _ban_address
-
 Optional work: Modify TweetStorage.sol to allow admin to be different from contract creator.
 
 Optional work: Inspect your code to make sure only admin would have privileges to ban or change admin.
+
+Optional work: Modify TweetStorage.sol to allow admin to only one address from tweeting.
+Hint: msg.sender is the one call tweet function.
+
+Optional work: Modify TweetStorage.sol to allow admin to ban certain address from using the contract.
+Hint: Use mapping(address => bool) _ban_address
