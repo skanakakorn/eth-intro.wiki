@@ -33,6 +33,13 @@ nodejs tweet_read.js --id 1
 
 The solutions for both tweet.js and tweet_read.js are here: https://github.com/skanakakorn/eth-intro/blob/master/ans
 
+Exercise: Modify TweetStorage.sol to allow admin to ban certain address from using the contract.
+Hint: Use mapping(address => bool) _ban_address
+
+Exercise: Modify TweetStorage.sol to allow admin to be different from contract creator.
+
+Exercise: Inspect your code to make sure only admin would have privileges to ban or change admin.
+
 Now we want to associate sender's address with some name. Therefor we need name registration system.
 Please take a look at [name registry contract name_registry.sol](https://github.com/skanakakorn/eth-intro/blob/master/name_registry.sol).
 There is no name registration app. You can write one as an optional work or just use Mist
