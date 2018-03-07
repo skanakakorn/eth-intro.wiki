@@ -46,7 +46,8 @@ You can use shell script.
 Choose one of this command depends on your platform.
 ```
 mist.exe --rpc http://192.168.56.102:8545
-/Applications/Mist.app/Contents/MacOS/Mist --rpc http://192.168.56.102:8545
+/Applications/Mist.app/Contents/MacOS/Mist --rpc http://192.168.56.102:8545 --swarmurl null
+
 mist --rpc http://192.168.56.102:8545
 ```
 
