@@ -42,6 +42,13 @@ You can use shell script.
 ./ge_linux_dev.sh console
 ```
 
+### Using Ethereum wallet with existing node
+
+Choose one of this command depends on your platform.
+```
+/Applications/Ethereum\ Wallet.app/Contents/MacOS/Ethereum\ Wallet --rpc http://192.168.56.102:8545
+```
+
 ### Using Mist with existing node
 Choose one of this command depends on your platform.
 ```
