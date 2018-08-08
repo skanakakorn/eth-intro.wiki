@@ -39,7 +39,7 @@ deploy”.
 
 Execute the contract creation script.
 ```
-nodejs create_contract1.js
+$ nodejs create_contract1.js
 ```
 
 Notice the contract address ? You’ll need it. Save it somewhere.
