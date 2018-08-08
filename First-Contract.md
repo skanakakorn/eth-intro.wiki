@@ -54,7 +54,7 @@ the contract more.
 ```javascript
 accounts = web3.eth.accounts;
 // unlock from_account 600 secs
-web3.personal.unlockAccount(accounts[0],"password1",6000)
+web3.personal.unlockAccount(accounts[0],"",6000)
 from_account = accounts[0];
 ```
 
