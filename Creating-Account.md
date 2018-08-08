@@ -30,7 +30,7 @@ geth account new
 
 From geth console
 ```javascript
-personal.unlockAccount(eth.accounts[0],"password1", 6000)
+personal.unlockAccount(eth.accounts[0],"", 6000)
 sender = eth.accounts[0];
 receiver = eth.accounts[1];
 amount = web3.toWei(0.0001, "ether")
