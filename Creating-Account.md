@@ -89,7 +89,7 @@ Geth can execute java script directly.
 $ geth --exec 'loadScript("checkbalances.js")' attach http://localhost:8545
 ```
 
-There is a script mine_background.js which does automatic mining. 
+There is a script mine_background.js which does automatic mining. You would not need this in the latest version of geth with --dev option.
 We can use --preload option to load this script when connecting as client.
 ```
 $ geth --preload mine_background.js attach http://localhost:8545
